@@ -1,3 +1,6 @@
+package com.basic.java8;
+import java.util.Arrays;
+
 class Java8FindTheMaximumStringLength {
     public static void main(String[] args) {
 
